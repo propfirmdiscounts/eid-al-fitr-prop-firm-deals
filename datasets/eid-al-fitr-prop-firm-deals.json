@@ -143,7 +143,7 @@
     "deal_id": 11491,
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
-    "title": "20% Off 5K to 50K Evaluation Accounts for Eid Al-Fitr",
+    "title": "20% Off 5K to 50K Evaluation Accounts for Eid Al-Fitr (code PFD)",
     "event": "Eid Al-Fitr",
     "offer_type": "coupon",
     "scope": [
@@ -151,7 +151,7 @@
     ],
     "discount_value": "20%",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "date_published": "2026-03-20",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-5k-50k-eid-al-fitr/",
