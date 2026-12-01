@@ -2,7 +2,7 @@
 
 Explore Eid Al-Fitr prop firm deals and discount codes from 9 proprietary trading firms, with 13 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified Eid Al-Fitr discount codes in the 2026 season are 65% OFF with code PFD at Funded Hero, and 20% OFF with code PFD at ThinkCapital.
+As of December 2026, the biggest verified Eid Al-Fitr discount codes in the 2026 season are 65% OFF with code PFD at Funded Hero, and 20% OFF with code PFD at ThinkCapital.
 
 ## Prop Firms with the Highest Eid Al-Fitr Discounts 2026
 
