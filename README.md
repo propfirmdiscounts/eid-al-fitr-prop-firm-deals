@@ -8,10 +8,10 @@ As of December 2026, the biggest verified Eid Al-Fitr discount codes in the 2026
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Eid Al-Fitr deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
-| 1 | Funded Hero | PFD | 65% | 65% Off Sitewide Challenge Pricing (Eid Mubarak) (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-65-off-eid-mubarak/) | Ended | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
-| 2 | ThinkCapital | PFD | 20% | 20% Off 5K to 50K Evaluation Accounts for Eid Al-Fitr (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-5k-50k-eid-al-fitr/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
-| 3 | WeMasterTrade | PFD | 30% | Eid Al-Fitr Promotion Cuts Upfront Entry Costs By 25% | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-eid-al-fitr-25-percent-discount-2026/) | Ended | [WeMasterTrade Page](https://propfirmdiscount.com/prop-firm/wemastertrade/) |
-| 4 | Finotive Funding | PFDC | 25% | 40% Sitewide Eid Al-Fitr Challenge Pricing | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-40-sitewide-eid-discount/) | Ended | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
+| 1 | Finotive Funding | PFDC | 65% | 40% Sitewide Eid Al-Fitr Challenge Pricing | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-40-sitewide-eid-discount/) | Ended | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
+| 2 | Funded Hero | PFD | 65% | 65% Off Sitewide Challenge Pricing (Eid Mubarak) (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-65-off-eid-mubarak/) | Ended | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
+| 3 | ThinkCapital | PFD | 20% | 20% Off 5K to 50K Evaluation Accounts for Eid Al-Fitr (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-5k-50k-eid-al-fitr/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
+| 4 | WeMasterTrade | PFD | 30% | Eid Al-Fitr Promotion Cuts Upfront Entry Costs By 25% | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-eid-al-fitr-25-percent-discount-2026/) | Ended | [WeMasterTrade Page](https://propfirmdiscount.com/prop-firm/wemastertrade/) |
 | 5 | Funded Trading Plus | PFD | 20% | 15% Reduction on Direct Funding Purchase Cost for Eid Al-Fitr | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-15-off-instant-funding-eid-al-fitr-2026/) | Ended | [Funded Trading Plus Page](https://propfirmdiscount.com/prop-firm/funded-trading-plus/) |
 | 6 | thePropTrade | PFD | 20% | 20% Discount and 100% Profit Split on Classic and Instant Funding Evaluation Pricing | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-20-discount-100-profit-split-classic-instant-funding/) | Ended | [thePropTrade Page](https://propfirmdiscount.com/prop-firm/the-prop-trade/) |
 | 7 | Forex Funds Flow | PFD | 10% | 15% Off Evaluation and Instant Accounts Eid Promotion | [View Deal](https://propfirmdiscount.com/deals/forex-funds-flow/forex-funds-flow-15-off-eid-promotion/) | Ended | [Forex Funds Flow Page](https://propfirmdiscount.com/prop-firm/forex-funds-flow/) |
@@ -41,7 +41,7 @@ This repository includes Eid Al-Fitr-tagged deals from firms with a verified sta
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 8 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 65% off with code PFD at Funded Hero. The code is separate from the Eid Al-Fitr offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 8 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 65% off with code PFDC at Finotive Funding. The code is separate from the Eid Al-Fitr offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
